@@ -1,0 +1,8 @@
+# Central settings. Add to this file as phases progress.
+project: AML-LOTO-FUND-FLOW
+random_seed: 42
+dataset_variant: HI-Small
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
