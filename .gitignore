@@ -236,3 +236,5 @@ data/processed/*
 *.joblib
 # Secrets
 .env
+
+!results/tables/*.csv
