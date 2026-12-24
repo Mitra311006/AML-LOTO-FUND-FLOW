@@ -1,0 +1,36 @@
+{
+  "raw": [
+    "log_amount_paid",
+    "log_amount_received",
+    "same_bank",
+    "same_account",
+    "cross_currency",
+    "hour",
+    "payment_format",
+    "payment_currency",
+    "receiving_currency"
+  ],
+  "history": [
+    "snd_out_cnt_all",
+    "snd_in_cnt_all",
+    "rcv_out_cnt_all",
+    "rcv_in_cnt_all",
+    "amt_vs_snd_out_mean"
+  ],
+  "pattern": [
+    "snd_out_cnt_1h",
+    "snd_in_cnt_1h",
+    "snd_out_cnt_24h",
+    "snd_in_cnt_24h",
+    "rcv_in_cnt_24h",
+    "rcv_out_cnt_24h",
+    "is_new_pair"
+  ],
+  "relay": [
+    "snd_in_amt_24h",
+    "relay_ratio_24h",
+    "relay_fwd_ratio_24h",
+    "min_since_last_in",
+    "relay_last_in_ratio"
+  ]
+}
