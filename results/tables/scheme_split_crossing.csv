@@ -1,0 +1,9 @@
+typology,schemes,spanning_more_than_one_split,spanning_%
+BIPARTITE,49,8,16.3
+CYCLE,54,25,46.3
+FAN-IN,40,18,45.0
+FAN-OUT,48,18,37.5
+GATHER-SCATTER,51,27,52.9
+RANDOM,41,11,26.8
+SCATTER-GATHER,44,23,52.3
+STACK,43,25,58.1

@@ -1,0 +1,6 @@
+{
+  "train_end_exclusive": "2022-09-06 13:36:00",
+  "val_end_exclusive": "2022-09-08 16:12:00",
+  "train_frac": 0.6,
+  "val_frac": 0.2
+}
